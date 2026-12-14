@@ -1,0 +1,64 @@
+go version go1.27.5 darwin/arm64
+go 1.23.0
+github.com/go-chi/chi/v5 v5.2.2 h1:CMwsvRVTbXVytCk1Wd72Zy1LAsAh9GxMmSNWLHCG618=
++ go test -count=1 ./mux
+ok  	github.com/cidekar/adele-framework/mux	0.132s
+exit=0
++ go build ./mux
+exit=0
+go 1.23.0
+github.com/go-chi/chi/v5 v5.2.4 h1:WtFKPHwlywe8Srng8j2BhOD9312j9cGUxG1SP4V2cR4=
++ go test -count=1 ./mux
+ok  	github.com/cidekar/adele-framework/mux	0.119s
+exit=0
++ go build ./mux
+exit=0
+go 1.23.0
+github.com/go-chi/chi/v5 v5.3.0 h1:halUjDxhshgXHMrao5bB8eNBXo/rnzwr8m5m36glehM=
++ go test -count=1 ./mux
+ok  	github.com/cidekar/adele-framework/mux	0.147s
+exit=0
++ go build ./mux
+exit=0
+go 1.23.0
+github.com/go-chi/chi/v5 v5.3.1 h1:3j4HZLGZQ3JpMCrPJF/Jl3mYJfWLKBfNJ6quurUGCf8=
+	Query(pattern string, h http.HandlerFunc)
++ go test -count=1 ./mux
+# github.com/cidekar/adele-framework/mux [github.com/cidekar/adele-framework/mux.test]
+mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)
+FAIL	github.com/cidekar/adele-framework/mux [build failed]
+FAIL
+exit=1
++ go build ./mux
+# github.com/cidekar/adele-framework/mux
+mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)
+exit=1
+go 1.23.0
+github.com/go-chi/chi/v5 v5.3.2 h1:5YQkICvTCSZ25hoRsyJazN0scjzKGiu4VAUc7H1o1nY=
+	Query(pattern string, h http.HandlerFunc)
++ go test -count=1 ./mux
+# github.com/cidekar/adele-framework/mux [github.com/cidekar/adele-framework/mux.test]
+mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)
+FAIL	github.com/cidekar/adele-framework/mux [build failed]
+FAIL
+exit=1
++ go build ./mux
+# github.com/cidekar/adele-framework/mux
+mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)
+exit=1
+go 1.24
+github.com/go-chi/chi/v5 v5.4.0 h1:+ufzvFTGKyin26Or5DLrlIDq4ygIDBVcj7oVNeeaYFE=
+	Query(pattern string, h http.HandlerFunc)
++ go test -count=1 ./mux
+# github.com/cidekar/adele-framework/mux [github.com/cidekar/adele-framework/mux.test]
+mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)
+FAIL	github.com/cidekar/adele-framework/mux [build failed]
+FAIL
+exit=1
++ go build ./mux
+# github.com/cidekar/adele-framework/mux
+mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)
+exit=1
+v5.4.0 with only #56 Query forwarder
+ok  	github.com/cidekar/adele-framework/mux	0.143s
+go build ./mux exit=0

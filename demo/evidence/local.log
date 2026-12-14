@@ -1,0 +1,58 @@
+go version go1.27.5 linux/arm64
+github.com/go-chi/chi/v5 v5.2.2
+ok  	github.com/cidekar/adele-framework/mux	0.002s
+parent
+go version go1.27.5 linux/arm64
+9518cfdb267202c38824f814c8b7f0fe387d23cbcbf340c1a93ffa676eafd17f  mux/mux.go
+b46836f39b2f37171d34515a17b1a2fbe39ce942e7d07e025b1d02b006c38de1  mux/mux_test.go
+9e361f2f17713a1b634c5252abc64f4b1280a9d69ea5294d1a717772dbf3b783  mux/types.go
+5a17caafa8c6fd901d975bdb362476e58ae1b1e162af6fc8000bc8b255f22477  go.mod
+a9a6dae2f68565071478ff1e5060cc116fe7bf1746b1f5da4b95e2083d0d18b7  go.sum
+e0c793e067fe2e9668a08f4256d2d71de43f681184b7be9e64da01ed14788959  /inputs/change.zip
+COMMITKIN_PACKAGE {"artifact":"e0c793e067fe2e9668a08f4256d2d71de43f681184b7be9e64da01ed14788959","dependencies":"b8c581838bf957ab89d1d37e9ebc1f6126e08e013a0f84c053168eb4e6c33fd4","installed":"e0c793e067fe2e9668a08f4256d2d71de43f681184b7be9e64da01ed14788959","selected_version":"v5.2.2"}
+COMMITKIN_TEST_START
+COMMITKIN_RESULTS {"Passed":27,"Failures":null}
+go test ./mux exit=0
+github.com/go-chi/chi/v5 v5.2.2 /tmp/commitkin-go-target
+github.com/cidekar/adele-framework/mux  /work
+github.com/cidekar/adele-framework/mux [github.com/cidekar/adele-framework/mux.test]  /work
+github.com/cidekar/adele-framework/mux.test  /work
+go build ./mux exit=0
+change
+go version go1.27.5 linux/arm64
+9518cfdb267202c38824f814c8b7f0fe387d23cbcbf340c1a93ffa676eafd17f  mux/mux.go
+b46836f39b2f37171d34515a17b1a2fbe39ce942e7d07e025b1d02b006c38de1  mux/mux_test.go
+9e361f2f17713a1b634c5252abc64f4b1280a9d69ea5294d1a717772dbf3b783  mux/types.go
+5a17caafa8c6fd901d975bdb362476e58ae1b1e162af6fc8000bc8b255f22477  go.mod
+a9a6dae2f68565071478ff1e5060cc116fe7bf1746b1f5da4b95e2083d0d18b7  go.sum
+8c806b6cd835f56492732bbafa0eeec7a7c7fa58ef294045dc5c7f283b46aeea  /inputs/change.zip
+COMMITKIN_PACKAGE {"artifact":"8c806b6cd835f56492732bbafa0eeec7a7c7fa58ef294045dc5c7f283b46aeea","dependencies":"b8c581838bf957ab89d1d37e9ebc1f6126e08e013a0f84c053168eb4e6c33fd4","installed":"8c806b6cd835f56492732bbafa0eeec7a7c7fa58ef294045dc5c7f283b46aeea","selected_version":"v5.2.2"}
+COMMITKIN_TEST_START
+COMMITKIN_RESULTS {"Passed":0,"Failures":["Downstream build failed · github.com/cidekar/adele-framework/mux · mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)"]}
+go test ./mux exit=1
+github.com/go-chi/chi/v5 v5.2.2 /tmp/commitkin-go-target
+github.com/cidekar/adele-framework/mux  /work
+github.com/cidekar/adele-framework/mux [github.com/cidekar/adele-framework/mux.test]  /work
+github.com/cidekar/adele-framework/mux.test  /work
+# github.com/cidekar/adele-framework/mux
+mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)
+go build ./mux exit=1
+retry
+go version go1.27.5 linux/arm64
+9518cfdb267202c38824f814c8b7f0fe387d23cbcbf340c1a93ffa676eafd17f  mux/mux.go
+b46836f39b2f37171d34515a17b1a2fbe39ce942e7d07e025b1d02b006c38de1  mux/mux_test.go
+9e361f2f17713a1b634c5252abc64f4b1280a9d69ea5294d1a717772dbf3b783  mux/types.go
+5a17caafa8c6fd901d975bdb362476e58ae1b1e162af6fc8000bc8b255f22477  go.mod
+a9a6dae2f68565071478ff1e5060cc116fe7bf1746b1f5da4b95e2083d0d18b7  go.sum
+8c806b6cd835f56492732bbafa0eeec7a7c7fa58ef294045dc5c7f283b46aeea  /inputs/change.zip
+COMMITKIN_PACKAGE {"artifact":"8c806b6cd835f56492732bbafa0eeec7a7c7fa58ef294045dc5c7f283b46aeea","dependencies":"b8c581838bf957ab89d1d37e9ebc1f6126e08e013a0f84c053168eb4e6c33fd4","installed":"8c806b6cd835f56492732bbafa0eeec7a7c7fa58ef294045dc5c7f283b46aeea","selected_version":"v5.2.2"}
+COMMITKIN_TEST_START
+COMMITKIN_RESULTS {"Passed":0,"Failures":["Downstream build failed · github.com/cidekar/adele-framework/mux · mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)"]}
+go test ./mux exit=1
+github.com/go-chi/chi/v5 v5.2.2 /tmp/commitkin-go-target
+github.com/cidekar/adele-framework/mux  /work
+github.com/cidekar/adele-framework/mux [github.com/cidekar/adele-framework/mux.test]  /work
+github.com/cidekar/adele-framework/mux.test  /work
+# github.com/cidekar/adele-framework/mux
+mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)
+go build ./mux exit=1

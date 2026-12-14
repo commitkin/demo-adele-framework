@@ -1,0 +1,23 @@
+Commitkin / downstream compatibility (GitHub App 2043789)
+https://github.com/commitkin/demo-chi/pull/1/checks?check_run_id=151673627592
+https://github.com/commitkin/demo-adele-framework/actions/runs/49295488668/job/151673658434
+Production verdict: regression (candidate_failed)
+Base: a03193278aab3d7070507dfc26a140dbb0b9a37c
+PR head: 24ef32ba525c50d67008ab6384fb751fc13afdf6
+Proposed merge: a7fc05e620938da9f60c05f71352533fcb1765dc (same tree as PR head)
+Consumer: 263db621c6a07e3497b191c092f8159278b1520c
+Command: go test ./mux
+Selected workflow lines in order of execution (base, proposed merge, retry)
+downstream	Run downstream tests	2026-12-14T13:18:55.2703424Z   EXECUTION_ID: 01a274b4-a7f2-795c-8e18-c2ddb10789c5
+downstream	Run downstream tests	2026-12-14T13:18:55.2799502Z   COMMITKIN_GO_IMAGE: golang:1.27.5-bookworm
+downstream	Run downstream tests	2026-12-14T13:18:55.2808302Z   COMMITKIN_BINARY_SHA256: 0accea92adf72b7af9e8e5aeb730fbad86e4e63132eae56aa07f83d7d604424b
+downstream	Run downstream tests	2026-12-14T13:19:09.2995082Z Digest: sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+downstream	Run downstream tests	2026-12-14T13:20:29.8203634Z COMMITKIN_PACKAGE {"artifact":"e0c793e067fe2e9668a08f4256d2d71de43f681184b7be9e64da01ed14788959","dependencies":"b8c581838bf957ab89d1d37e9ebc1f6126e08e013a0f84c053168eb4e6c33fd4","installed":"e0c793e067fe2e9668a08f4256d2d71de43f681184b7be9e64da01ed14788959","selected_version":"v5.2.2"}
+downstream	Run downstream tests	2026-12-14T13:20:29.8206109Z COMMITKIN_TEST_START
+downstream	Run downstream tests	2026-12-14T13:20:40.4546523Z COMMITKIN_RESULTS {"Passed":27,"Failures":null}
+downstream	Run downstream tests	2026-12-14T13:20:52.8344325Z COMMITKIN_PACKAGE {"artifact":"8c806b6cd835f56492732bbafa0eeec7a7c7fa58ef294045dc5c7f283b46aeea","dependencies":"b8c581838bf957ab89d1d37e9ebc1f6126e08e013a0f84c053168eb4e6c33fd4","installed":"8c806b6cd835f56492732bbafa0eeec7a7c7fa58ef294045dc5c7f283b46aeea","selected_version":"v5.2.2"}
+downstream	Run downstream tests	2026-12-14T13:20:52.8346746Z COMMITKIN_TEST_START
+downstream	Run downstream tests	2026-12-14T13:21:03.0497276Z COMMITKIN_RESULTS {"Passed":0,"Failures":["Downstream build failed · github.com/cidekar/adele-framework/mux · mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)"]}
+downstream	Run downstream tests	2026-12-14T13:21:15.1343582Z COMMITKIN_PACKAGE {"artifact":"8c806b6cd835f56492732bbafa0eeec7a7c7fa58ef294045dc5c7f283b46aeea","dependencies":"b8c581838bf957ab89d1d37e9ebc1f6126e08e013a0f84c053168eb4e6c33fd4","installed":"8c806b6cd835f56492732bbafa0eeec7a7c7fa58ef294045dc5c7f283b46aeea","selected_version":"v5.2.2"}
+downstream	Run downstream tests	2026-12-14T13:21:15.1346397Z COMMITKIN_TEST_START
+downstream	Run downstream tests	2026-12-14T13:21:25.2798039Z COMMITKIN_RESULTS {"Passed":0,"Failures":["Downstream build failed · github.com/cidekar/adele-framework/mux · mux/mux.go:226:16: cannot use r (variable of type *Mux) as chi.Router value in argument to processRouter: *Mux does not implement chi.Router (missing method Query)"]}
